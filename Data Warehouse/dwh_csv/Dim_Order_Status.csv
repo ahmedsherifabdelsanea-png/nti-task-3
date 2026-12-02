@@ -1,0 +1,5 @@
+status_key,order_status,is_shipped,is_cancelled
+1,Cancelled,0,1
+2,Delivered,1,0
+3,Pending,0,0
+4,Shipped,1,0

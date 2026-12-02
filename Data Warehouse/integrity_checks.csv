@@ -1,0 +1,14 @@
+check,passed,detail
+Fact_Sales rows == cleaned order rows,True,1325 vs 1325
+"Fact_Sales grain unique (order_id, product_key)",True,no duplicate lines
+Net revenue reconciles with cleaned data,True,"1,373,127.34 vs 1,373,127.34"
+Line profit reconciles with cleaned data,True,"380,042.34 vs 380,042.34"
+Fact_Sales.order_date_key found in Dim_Date,True,no orphan dates
+Fact_Sales.ship_date_key found in Dim_Date,True,no orphan dates
+Fact_Daily_Quality dates found in Dim_Date,True,no orphan dates
+Fact_Sales.customer_key found in Dim_Customer,True,no orphan keys
+Fact_Sales.product_key found in Dim_Product,True,no orphan keys
+Fact_Sales.status_key found in Dim_Order_Status,True,no orphan keys
+Fact_Sales.payment_key found in Dim_Payment_Method,True,no orphan keys
+Not-shipped lines point to Unknown date and NULL delivery_days,True,consistent
+Fact_Book_Catalog keys found in dimensions,True,no orphan keys

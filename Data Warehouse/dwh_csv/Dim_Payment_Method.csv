@@ -1,0 +1,5 @@
+payment_key,payment_method,is_cash
+1,Card,0
+2,Cash,1
+3,Online,0
+4,Wallet,0

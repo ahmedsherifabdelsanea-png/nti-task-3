@@ -1,0 +1,31 @@
+product_key,product_id,product_name,category,unit_cost,current_stock,reorder_level,stock_alert,units_below_reorder
+1,P001,Wireless Headphones,Electronics,450,120,30,Healthy,0
+2,P002,Bluetooth Speaker,Electronics,300,80,25,Healthy,0
+3,P003,Smart Watch,Electronics,900,45,20,Healthy,0
+4,P004,Phone Charger,Electronics,60,200,50,Healthy,0
+5,P005,USB Cable,Electronics,25,0,40,Out of Stock,40
+6,P006,Power Bank,Electronics,220,18,20,Reorder Needed,2
+7,P007,Laptop Stand,Electronics,180,60,15,Healthy,0
+8,P008,Coffee Maker,Home,550,40,15,Healthy,0
+9,P009,Kettle,Home,180,70,20,Healthy,0
+10,P010,Vacuum Cleaner,Home,1200,22,10,Healthy,0
+11,P011,Desk Lamp,Home,140,55,20,Healthy,0
+12,P012,Wall Clock,Home,90,8,15,Reorder Needed,7
+13,P013,Bed Sheet Set,Home,260,45,20,Healthy,0
+14,P014,Face Cream,Beauty,120,90,30,Healthy,0
+15,P015,Shampoo,Beauty,55,0,40,Out of Stock,40
+16,P016,Perfume,Beauty,380,35,15,Healthy,0
+17,P017,Lipstick,Beauty,70,110,30,Healthy,0
+18,P018,Sunscreen,Beauty,95,6,20,Reorder Needed,14
+19,P019,T-Shirt,Fashion,80,200,50,Healthy,0
+20,P020,Jeans,Fashion,220,90,30,Healthy,0
+21,P021,Sneakers,Fashion,420,60,20,Healthy,0
+22,P022,Handbag,Fashion,350,40,15,Healthy,0
+23,P023,Cap,Fashion,50,4,20,Reorder Needed,16
+24,P024,Scarf,Fashion,70,0,15,Out of Stock,15
+25,P025,Yoga Mat,Sports,110,55,15,Healthy,0
+26,P026,Dumbbell Set,Sports,280,30,10,Healthy,0
+27,P027,Running Shoes,Sports,520,45,15,Healthy,0
+28,P028,Water Bottle,Sports,40,180,50,Healthy,0
+29,P029,Jump Rope,Sports,35,9,15,Reorder Needed,6
+30,P030,Fitness Tracker,Sports,480,25,10,Healthy,0

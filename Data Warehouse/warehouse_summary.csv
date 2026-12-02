@@ -1,0 +1,11 @@
+table,rows,columns
+Dim_Date,77,10
+Dim_Customer,150,5
+Dim_Product,30,9
+Dim_Order_Status,4,4
+Dim_Payment_Method,4,3
+Dim_Book_Category,50,2
+Dim_Book,1000,5
+Fact_Sales,1325,20
+Fact_Daily_Quality,67,9
+Fact_Book_Catalog,1000,10
